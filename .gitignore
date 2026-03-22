@@ -1,5 +1,5 @@
-GROQ_API_KEY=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
-MONGO_URL=mongodb+srv://myAtlasDBUser:jaat%40123@myatlasclusteredu.3ltewth.mongodb.net/chatbotDB?retryWrites=true&w=majority
-GOOGLE_API_KEY=AIzaSyC8xxxxxx
-SEARCH_ENGINE_ID=60a03998319da49cd
-WEATHER_API_KEY=your_weather_key
+.env
+.venv
+__pycache__
+*.pyc
+*.db
