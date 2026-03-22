@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dharmu AI Assistant</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+<!-- CSS file -->
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">DHARMU AI</div>
+  <div class="badge">
+    <span class="badge-dot"></span>
+    Online Assistant
+  </div>
+</header>
+
+<div class="container">
+
+  <div class="hero" id="hero">
+    <div class="hero-icon">✦</div>
+    <h1>D.A.I<br>Assistant</h1>
+    <p>Your personal intelligent chatbot Developed by ❤️  Dharmendra</p>
+    
+    <div class="suggestions">
+      <span class="chip" onclick="fillPrompt('What is Python?')">What is Python?</span>
+      <span class="chip" onclick="fillPrompt('Latest AI news')">Latest AI news</span>
+      <span class="chip" onclick="fillPrompt('Best React tutorials')">Best React tutorials</span>
+      <span class="chip" onclick="fillPrompt('What is .NET?')">What is .NET?</span>
+    </div>
+  </div>
+
+  <div id="chatArea"></div>
+
+</div>
+
+<div class="input-wrap">
+  <div class="input-box">
+    <textarea id="msg" placeholder="Ask anything ..." rows="1"></textarea>
+    <button class="send-btn" onclick="send()">
+      ➤
+    </button>
+  </div>
+  <div class="hint">Press Enter to send · Shift+Enter for new line</div>
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
